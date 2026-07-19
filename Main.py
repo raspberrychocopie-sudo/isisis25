@@ -1,4 +1,5 @@
 import sys
+import os
 import asyncio
 import logging
 from pathlib import Path
@@ -8,9 +9,12 @@ from aiogram.filters import Command
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 
 # -------------------- НАСТРОЙКИ --------------------
-BOT_TOKEN = "8940103117:AAEBi9R2aaqL5uAHVsKYbPNH5OgCO6rZbz0"  # замените на реальный
-DATA_FOLDER = r"C:\Users\raspb\OneDrive\Рабочий стол\IsThis25"
-REGION_FOLDER = "Регион"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+if not BOT_TOKEN:
+    raise ValueError("BOT_TOKEN не задан в переменных окружения!")
+
+# Путь к данным: сначала берём из переменной окружения, иначе - папка скрипта
+DATA_FOLDER = Path(os.getenv("DATA_FOLDER", "."))
 
 logging.basicConfig(
     level=logging.INFO,
@@ -22,11 +26,12 @@ logger = logging.getLogger(__name__)
 # -------------------- ЗАГРУЗКА ДАННЫХ --------------------
 def load_data():
     data = {}
-    base = Path(DATA_FOLDER)
+    base = DATA_FOLDER
     if not base.exists():
-        logger.error(f"Папка {DATA_FOLDER} не найдена!")
+        logger.error(f"Папка {DATA_FOLDER} не найдена! Убедитесь, что данные загружены на хостинг.")
         return data
 
+    # Ищем все подпапки в DATA_FOLDER (они считаются категориями)
     for folder in base.iterdir():
         if not folder.is_dir():
             continue
@@ -37,16 +42,16 @@ def load_data():
             if not file_path.is_file():
                 continue
 
-            # Определяем категорию для региона
+            # Определяем категорию для региона (по первой цифре имени файла)
             category = None
-            if folder_name == REGION_FOLDER:
+            if folder_name == "Регион":  # жёстко задано имя папки региона
                 first_char = file_path.stem[0] if file_path.stem else ''
                 if first_char in ('1', '2', '3'):
                     category = int(first_char)
 
             # Формируем отображаемое имя
             stem = file_path.stem
-            if folder_name == REGION_FOLDER and category is not None:
+            if folder_name == "Регион" and category is not None:
                 # "1 - ЧП Приморье - 1930302153" -> "ЧП Приморье"
                 parts = stem.split(" - ")
                 if len(parts) >= 3:
@@ -72,9 +77,8 @@ def load_data():
                 line = line.strip()
                 if not line:
                     continue
-                # Проверяем формат с '|'
                 if '|' not in line:
-                    continue  # пропускаем строки без разделителя (как в Точиках)
+                    continue  # пропускаем строки без разделителя
                 parts = line.split('|')
                 if len(parts) < 2:
                     continue
@@ -99,12 +103,11 @@ def load_data():
 USER_DATA = load_data()
 if not USER_DATA:
     logger.warning("Нет данных! Проверьте структуру папок и файлов.")
-    # Но бот продолжит работать, просто будет всегда говорить "не найден"
 
 # -------------------- ЛОГИКА --------------------
 def get_region_result(user_id):
     entries = USER_DATA.get(user_id, [])
-    region = [e for e in entries if e['folder'] == REGION_FOLDER and e['category'] is not None]
+    region = [e for e in entries if e['folder'] == "Регион" and e['category'] is not None]
     if not region:
         return "Вряд-ли, во всяком случае в городских группах его нет", []
 
@@ -127,7 +130,7 @@ def get_region_result(user_id):
 
 def get_other_folders(user_id):
     entries = USER_DATA.get(user_id, [])
-    others = [e for e in entries if e['folder'] != REGION_FOLDER]
+    others = [e for e in entries if e['folder'] != "Регион"]
     if not others:
         return []
 
@@ -143,6 +146,7 @@ def get_other_folders(user_id):
     return result
 
 def save_missing(user_id, link=None):
+    # Сохраняем в файл в текущей папке (на хостинге будет создан в корне проекта)
     with open("missing_links.txt", "a", encoding='utf-8') as f:
         ts = datetime.now().isoformat()
         if link:
@@ -210,4 +214,3 @@ if __name__ == "__main__":
         logger.info("Остановлен пользователем")
     except Exception as e:
         logger.error(f"Ошибка: {e}", exc_info=True)
-        input("Нажмите Enter для выхода...")
