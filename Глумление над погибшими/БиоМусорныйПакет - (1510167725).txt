@@ -1,0 +1,439 @@
+﻿         id |  today_msg | username                         | name
+ 7045068144 |        349 | @invalid_9                       | Хв 
+ 6697921122 |        245 |                                  | Цирулев 
+ 6730442915 |        132 | @OGR0MEN                         | Мистр крут мудр Иван танк³⁷( поглотитель) 
+  790237100 |         86 |                                  | Wild Kayfat
+  357877342 |         78 | @Kenzennaru_seishi               | Юра Ілляшенко
+ 1774738790 |         49 | @akirafuck                       | ✙Snekko ふぉれそご 41✙
+ 1488843764 |         38 | @RickSynt_1                      | Rick harmful
+  764190301 |         35 | @Adeptus_Filaretus               | Filaret ❄️ 
+ 5322907595 |         27 |                                  | Freito 
+  495906567 |         23 | @TotalAnusDestroyer              | Дедушка Нургл🏴‍☠️
+ 6511476237 |         23 | @Pr0st0r1                        | Sasha 
+  635121209 |         21 | @fluviatilis                     | Міша 
+ 7831032595 |         19 |                                  | ▵🇺🇦➕Слава Україні➕🇺🇦 ▵ 
+  124221316 |         17 | @WVoid                           | Void 
+  495078631 |         17 | @starterov                       | startєrov. 
+ 5363278559 |         13 | @dorogochin_chin                 | Mak_similian 
+  707289493 |         13 | @Genetic_Affiction               | Wille Von Peterson
+ 6523122513 |         11 |                                  | oxiparagon 
+  934103175 |         11 | @Az09500                         | Lil Pump Lil Pump
+ 5486583453 |         10 |                                  | Император Галактики
+  647552371 |         10 | @routv                           | Владимир К. 
+  548809970 |          9 | @neasciaesu                      | no name iforgot
+  492420258 |          7 | @Comanche9824                    | Василий 
+ 7565066223 |          7 | @Alexgruz007                     | Алекс 🚚 
+ 1185643972 |          6 |                                  | Van Helsing
+ 5760194598 |          4 |                                  | Цезар 
+  548419596 |          4 | @BohdanBohdanBohdanBohdanBohdan  | Bohdan 
+ 5068878152 |          3 | @gertrreww                       | Влад 
+ 5288452316 |          3 |                                  | НАТАША ВАШАТА
+  386065363 |          3 | @PacmanUA                        | Богдан 
+ 1642184335 |          2 | @dudjfb                          | кінець контактної підвіски 
+ 1494076715 |          2 | @vandaIl                         | V A N D A L L 🥷🏽
+ 5238187132 |          2 | @Vladimiroviichhh                | Volodymyr 
+  131032833 |          2 |                                  | Atavistic Enemy 
+  900621232 |          2 | @ssrdep                          | ✙ Superba Ablastisque Testiculis  
+  567888496 |          2 | @vdmx24                          | Владислав 
+ 5201559801 |          2 |                                  | Сергей Уайт
+ 6121283009 |          2 | @Stydak7699                      | Студент 
+  423375974 |          1 | @TheHoopoebird                   | Діма Удод
+  765967647 |          1 | @Yagodril                        | Yagodril 
+  437823154 |          1 | @don5115                         | DON 
+ 5351534503 |          1 |                                  | pycня, чтo c eбaлoм? ㅤ
+  761924578 |          1 | @OlNic2                          | OlNic 
+  345153430 |          1 | @Ivan_Kalinov                    | Ivan Kalinov
+  729907878 |          1 | @space_envoy42                   | space.envoy space.envoy
+ 6612736358 |          1 |                                  | Тамерлан 
+ 6329188857 |          1 |                                  | Михаил 
+ 2069820658 |          1 |                                  | Vitalik 
+  605236991 |          1 |                                  | $$$ 
+ 2068638255 |          0 |                                  | Y Серпень Y
+ 1653522426 |          0 | @McSim90                         | P.M.V. Transport 
+ 1677665248 |          0 | @Nomtg1                          | Имя Фамилия
+ 1685489416 |          0 | @rabotavsem7890                  | Vanilla Face
+ 1718124283 |          0 | @ronin126                        | Ronin 
+ 1718982458 |          0 | @fr0staman_bot                   | EPYC 
+ 1759349848 |          0 | @gratrok                         | горох з багетом 
+ 1761442914 |          0 | @gShka45                         | GgshKA 
+ 1766780740 |          0 | @Javelik_a                       | Javid Valiyev ꑭ
+ 1785629556 |          0 | @siickcccessful                  | Su5s5srul 
+  311000046 |          0 | @Huston24                        | Le chat 
+  323353067 |          0 | @trickonometry                   | Антон 
+  336699761 |          0 | @LuciusWolf                      | Люциус Вульф
+  360531039 |          0 |                                  | Roman Roman
+  366109559 |          0 | @ArtemKit88                      | Artеm 
+  366211279 |          0 | @lucidpilot                      | Nik 
+  370833849 |          0 | @fundamental_constants           | Dan 
+  383815143 |          0 | @alextattooing                   | Alex 
+  384670427 |          0 | @kabasyan                        | Єгор Швець
+  393152323 |          0 |                                  | Illia 
+  394259898 |          0 | @hemmy1111                       | : 
+  394304696 |          0 | @epstein_crew                    | Grinch 
+  395991271 |          0 | @R0kks                           | RD 
+  408915101 |          0 | @how_can_i_be_sure               | Conan Barbarian
+  409725477 |          0 |                                  | The Last Jedi 
+  421707618 |          0 | @astra_mil1tarum                 | Freedom 
+  423973154 |          0 | @hali4ax                         | Vitalii 
+  427127662 |          0 | @hikikki                         | 😈Psycho 👽Path
+  437945706 |          0 |                                  | 🐺 
+  441083541 |          0 | @enw_defnyddiwr                  | Всеволод 
+  441654442 |          0 |                                  | space envoy 
+  444312344 |          0 | @sarawatieee                     | 伊万 
+ 1820322803 |          0 | @DiscoNinja108                   | DISCO NINJ∆ 
+ 1829445176 |          0 | @Eb3we12                         | Vadim 
+ 1833663045 |          0 |                                  | 🇷🇺Roman Belyanov 🇷🇺
+ 1849983528 |          0 | @Alexey_nezlodey                 | Alexey 
+ 1850116308 |          0 |                                  | ᅠ 
+ 1851655145 |          0 | @Lacy_002                        | 🥰 
+ 1863035134 |          0 |                                  | Raz 
+ 1866542588 |          0 |                                  | 1 
+ 1875478463 |          0 |                                  | Le Gush 
+ 1877767608 |          0 | @ZvidrinshAdolfs                 | Profesor 
+ 1898043917 |          0 | @Sergeyvrtn                      | Sergey 
+ 1900217240 |          0 | @MeningitisTyphoidis             | Менингит Тифозный
+ 1934837291 |          0 | @Keebech                         | Keebech 
+ 1936238287 |          0 |                                  | Vitalii 
+ 8560699099 |          0 |                                  | милина 
+ 8563599766 |          0 |                                  | Оксана Образование Высшее
+ 8595832310 |          0 | @Mirilo_bot                      | Mirilo_bot 
+ 8616131678 |          0 |                                  | アレックス🔞 
+ 8619324338 |          0 |                                  | Ivan Adrian
+ 8635358713 |          0 |                                  | Антонина Набережнева
+ 8650020432 |          0 |                                  | наташа 
+ 8658138519 |          0 |                                  | Антон Комаров
+   57802457 |          0 | @skyblade                        | Aleksey 
+  128140497 |          0 | @AlxBgl                          | Oleksandr 
+  137440738 |          0 | @Bogdan_Avarets                  | Avarets 
+ 5253922892 |          0 |                                  | 3 777
+ 5257178520 |          0 | @Oleg021066                      | ̷𝐎𝐋𝐄𝐆 
+ 5281701214 |          0 |                                  | Анатолiй Устименко
+ 5286693630 |          0 |                                  | Alex 
+ 5308678190 |          0 |                                  | День Триффидов
+ 5312816453 |          0 | @FloMasterson                    | T Av
+ 5316093567 |          0 |                                  |  
+ 5320816220 |          0 | @no_father_bot                   | Папка в пакєтє 
+ 5325120585 |          0 |                                  |  
+ 5336170232 |          0 | @desir665                        | Ares___ 
+ 5341084397 |          0 |                                  | Виктор Негодяй
+ 5350249568 |          0 |                                  | 𝘇 𐰁 Saharov ᶻ 𝘇 
+ 5352884134 |          0 |                                  | Матвей 
+ 5362156679 |          0 |                                  | Boris 
+ 5362370920 |          0 |                                  | Тимур Муцураев
+ 5363098165 |          0 | @Bad_is_Broken                   | Saul Goodman 
+ 5374520825 |          0 |                                  |  
+ 5385344700 |          0 |                                  | Борис Джонсонюк
+  462570118 |          0 | @OlgaBejj                        | Ольга Бей
+  466192692 |          0 | @fasttaker777                    | Stanislav Lapushansky
+  482891812 |          0 | @dx_hc                           | ｔｅｌｅｐａｔｈテレパシー能力者 
+  483081288 |          0 | @Diettmar                        | Farlong Riz
+  483531212 |          0 | @corepos                         | 1 
+  497805394 |          0 | @ilmaa007                        | Александр 
+  522960004 |          0 | @KAPTOWKA                        | ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠᅠ ᅠᅠᅠᅠ 
+  523811794 |          0 | @Den_Kostyuk                     | Den Kostyuk
+  535200230 |          0 | @ru_vpizdu                       | Сіон 
+  536350733 |          0 |                                  | Oleksandr✙➔ 
+  540823523 |          0 | @Knurman                         | Папа Римский
+  559496436 |          0 | @XR3DA                           | Oleksandr 
+  562205332 |          0 | @MechanicalMan88                 | Hb Hb
+  573210613 |          0 | @arklas                          | algys arklas
+  577062887 |          0 | @MaraMirror                      | △Паляниця△🇺🇦 
+  583502030 |          0 |                                  | Кучерявый 
+  586354947 |          0 | @Arias69                         | Агias 
+  586780936 |          0 |                                  | Василий 
+  587162080 |          0 | @Hryhorych                       | Андрій 🐻 
+  589176869 |          0 | @manager_rep                     | Менеджер 
+  592294197 |          0 | @Panas09                         | Кермит 
+  592918405 |          0 |                                  | Nazarᛉᛏϟ 
+ 5883769620 |          0 |                                  | Joe 
+ 5887919458 |          0 | @Galina948                       | Галина 
+ 5904298232 |          0 |                                  | Vasia Vasia
+ 5926887465 |          0 | @OIL_MERCEDES                    | OIL MERCEDES
+ 5945611135 |          0 | @FIT2LOVE                        | Forever Young 
+ 5966951409 |          0 |                                  | Нонель 
+ 5969319119 |          0 |                                  | Black Live Matter 
+ 1363955980 |          0 |                                  | Вижець 
+ 1377541535 |          0 | @Genoc1d_Rusni                   | Тарас Бас∆єв ✙
+ 1378755433 |          0 | @HolyWeaponised                  | 🚕ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ👨‍🦼ㅤㅤㅤㅤㅤㅤ🚓ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ👨‍🦽 
+ 1384467596 |          0 | @flopponski                      | Уберганджубас 
+ 1412951411 |          0 |                                  | Ангелина 
+ 1422154627 |          0 | @Ilyabv95                        | Илья 
+ 1433087675 |          0 |                                  | John 
+ 6155275642 |          0 |                                  | Варвара 
+ 6163030363 |          0 |                                  | bosko777 
+ 6257365927 |          0 |                                  | UEFA Лига Чемпионов ⚽
+ 6264965948 |          0 |                                  | Зелим 
+ 6002712166 |          0 |                                  | Галина 
+ 6008480648 |          0 |                                  | Ангел божий Кастиил 
+ 6023453922 |          0 |                                  | Марк 
+ 6052268349 |          0 | @Stm0430                         | Maksym 
+ 6057687935 |          0 |                                  | 4igur 
+ 6064379962 |          0 | @vvvssrtr                        | 007 
+ 6106135218 |          0 | @vadimratobylski                 | Вадим Ратобыльский.
+ 6115966418 |          0 | @vlad_cirull                     | Владіслав Цирулєнко🇺🇦
+ 6118708039 |          0 |                                  | Pavlo 
+ 6149307508 |          0 |                                  | Хельг Сапиенс
+ 5101039411 |          0 | @IrynaIrinka9                    | Irinka Iryna
+ 5102965882 |          0 | @art3541                         | Hanzler 
+ 5113602192 |          0 | @JudgeDredd1488                  | Андрей Рэд
+ 5114409049 |          0 |                                  |  
+ 5126869703 |          0 | @Igorega_88                      | Igorega_88 
+ 5137994780 |          0 | @iris_bs_bot                     | Iris | Bright Sophie 
+ 5142681090 |          0 |                                  | Ivah Sidorov 
+ 5156898596 |          0 |                                  | Sergio Klucheli
+ 5165394629 |          0 | @HalalPig2004                    | EmoCreeper2004 
+ 5172166019 |          0 | @saintjavelin_bot                | Saint Javelin 
+ 5172669495 |          0 | @rKr228                          | רומן טייגה
+ 5176501362 |          0 | @Maksym2007                      | Maksym 
+ 5176568936 |          0 | @Little_Demon123                 | Marine 
+ 5176625971 |          0 |                                  | Ангел 
+ 5195496042 |          0 | @Madcape                         | Frank Joker
+ 5215072480 |          0 |                                  | Andrian 
+ 5242490280 |          0 | @YKostyk82                       | Yuri 
+ 5242562123 |          0 |                                  | Светлана 
+ 5245866012 |          0 |                                  | Александр 
+  609517172 |          0 | @MissRose_bot                    | Rose 
+  617410336 |          0 | @Gehinom                         | Dimon Cheek
+  619807751 |          0 | @X14XLuciferX88X                 | ✙𝖂4𝕽∆⛧ ⛧∆𝕸0𝖓𝖌3𝕽ꑭ
+  624696358 |          0 | @alex_dnsv                       | Alex Denisov
+  624901569 |          0 | @Vamperium                       | 𝖁𝖆𝖒𝖕𝖊𝖗𝖎𝖚𝖒 
+  625439413 |          0 | @Vladok47                        | Vladok Владислав
+  631906896 |          0 | @Den20646                        | Den4ik89 
+  632856103 |          0 |                                  | Carnivore 
+  647297835 |          0 | @CoconutOneLove                  | Mr. Ban 
+  650780986 |          0 |                                  | RobloxSMS 
+  661423963 |          0 |                                  | Boba Fett 
+  661773877 |          0 |                                  | ✙ 
+  662754267 |          0 | @arthuriantech                   | Monochrome 
+  667021435 |          0 |                                  | LeKo 
+  669880330 |          0 | @DemEg999                        | Egor 
+  676460405 |          0 |                                  | Andy Ustim
+  683601682 |          0 | @Allen_WDulles                   | Тhе рhіІоsорhеr rерtіІіаn 
+  705068789 |          0 | @Zakoretskii98                   | Zakoretskii98 
+  705261741 |          0 |                                  | 𝓓𝓪𝓿𝓲𝓭 
+  706803382 |          0 |                                  | ________ 
+  707209692 |          0 | @Aibazir                         | Aibazir 
+  707693258 |          0 | @iris_cm_bot                     | Iris | Чат-менеджер 
+  708685828 |          0 | @Razmerio                        | Razmerio 
+  710340014 |          0 | @Dmytro_Pivt                     | Дмитро 
+  722559836 |          0 |                                  | AR 
+  739808271 |          0 | @DonRomate                       | 𝕯𝖔𝖓𝕽𝖔𝖒𝖆𝖙𝖊 
+ 1207591593 |          0 | @Cells_InterLinked_Dreadfully    | KD6-3.7 
+ 1209971697 |          0 | @Drei_Drei_Drei                  | Drei 
+ 1210809745 |          0 | @pashkaaaa                       | Пашка) 
+ 1212789629 |          0 |                                  | Durmaz Taniya
+ 1237060331 |          0 | @ElKaymano                       | K 
+ 1245881074 |          0 |                                  | DOBRO 
+ 1255419456 |          0 | @traxantress                     | #@!& 
+ 1262696299 |          0 |                                  | сергей сергей
+ 1296803410 |          0 | @Ahuli_Onitsuka1488              | ✙Baka Ваka✙
+ 1300694780 |          0 |                                  |  
+ 1303300901 |          0 |                                  | 𝕆𝕃𝔼𝕂𝕊𝔸ℕ𝔻ℝ 
+ 1304874881 |          0 |                                  | Groze 
+ 1305431600 |          0 |                                  | Олег Тимофієв
+ 1311855951 |          0 | @seraaa_20                       | С 
+ 1331197324 |          0 | @ndrtprv                         | 🍉A Toporov🍉
+ 1065585803 |          0 | @GomoGomoZekGeroi                | Гомо Гомо Зек Герой Гомо Гомо Зек Герой
+ 1106407321 |          0 | @Estas_G                         | Estas 
+ 1133890369 |          0 |                                  | . 
+ 1139537366 |          0 | @Bellum12_1                      | Bellum 
+ 1165733265 |          0 | @Selviarne                       | Selviarne 
+ 1193829913 |          0 |                                  | 8 
+ 1194315135 |          0 | @derggolem                       | פאבל 
+  770515884 |          0 | @AMQrUn                          | ✙ Moldova e România ✙ 🇲🇩 🇺🇦 🇷🇴 
+  775425067 |          0 | @yee_zus                         | Нeстор 
+  784274261 |          0 |                                  | Святослав 
+  786606612 |          0 | @OleksanderWork                  | Олександр 
+  795538963 |          0 | @deda_vnyk                       | Deda Vnyk
+  800172473 |          0 |                                  | Краб 
+  804898150 |          0 |                                  | Жора 
+  805393090 |          0 | @wayfarer091                     | Brewer@091 
+  830658077 |          0 |                                  | Алексей Копылов
+  844886418 |          0 |                                  | DιρρακιηΣ 
+  859680379 |          0 | @magisterabsurdum                | Магистр Абсурдов
+  862095974 |          0 | @propper228                      | Mr. Propper
+  913171274 |          0 | @genealog_ia                     | Дмитро Степаненко
+  913200513 |          0 | @SneGur11                        | SneGur🎅 
+  928404067 |          0 |                                  | Russian let's go 
+  938710010 |          0 |                                  | Proudly Canadian
+  940374901 |          0 | @vamsoned                        | belarus 
+  941143379 |          0 | @Vadimkunakov                    | Вадим Кунаков
+  944777289 |          0 | @Max1471                         | Max 
+  949368165 |          0 | @tdp_5                           | Данил 
+  949477168 |          0 | @Vladexghyj                      | BARABAN 
+  965208302 |          0 | @Spacevolo                       | VVB 
+ 1014716619 |          0 | @AndrewPol                       | Andrey Pol
+ 1017405469 |          0 |                                  | Vitaliy Petrovich 
+ 1017960909 |          0 |                                  | Тетяна 
+ 1020405185 |          0 | @WtfNoobs                        | Шобаттай 
+ 1025218316 |          0 | @AlexKalas                       | Леха Калаш
+ 1025851763 |          0 | @KelerBlazzerTerron              | 𝔏𝔢𝔰𝔦 𝔑𝔢𝔬𝔫 ℌ𝔢𝔯𝔪𝔦𝔱4444
+ 6300933058 |          0 | @sadsdxxc                        | Водительское Удостоверение
+ 6308939767 |          0 | @parlament2028                   | Ǥ⋒ℕℬΘΘℒ 
+ 6312592417 |          0 |                                  | Дмитрий Воронов
+ 6337409826 |          0 |                                  | Chnris 
+ 6355923598 |          0 | @Kudasaybasay                    | Аллах 
+ 6379265861 |          0 | @JesusChristBePraised            | ✙ Отец Богута ✙ 
+ 6386749353 |          0 |                                  | Байсангур 
+ 6406310110 |          0 | @MMOLLI_100                      | Матвей 
+ 6406463407 |          0 | @Ivycjludegb                     | Pony Pie💅🏻 
+ 6446063268 |          0 | @tdadmtr                         | Dmtr Dmtr
+ 6471300637 |          0 | @Orthodoxordeath7777             | Orthodox Christian 
+ 6474281663 |          0 | @NASTYA_22_134                   | Александровна👑 
+ 6474459007 |          0 |                                  | ernest 
+ 6487989620 |          0 |                                  | Alex I. 
+ 6496508499 |          0 |                                  | Влад Парнуха
+ 6501886977 |          0 |                                  | BariBari 
+ 6519539134 |          0 |                                  | Jip 
+ 6555896400 |          0 | @TemaTurb0                       | Tema 
+ 6589195754 |          0 | @khuyvoyne                       | dangerous dreamer
+ 6595062427 |          0 |                                  | Голубой Большевик
+ 6613259219 |          0 | @VladUA_1244                     | Владіслав Іваніченко🇺🇦
+ 6620527195 |          0 |                                  | Sandip Kumar
+ 6635256509 |          0 | @Death_To_Rashists_Bot           | Смерть Рашистам 
+ 6638271548 |          0 |                                  | ТЕНЬ 
+ 6653768581 |          0 |                                  | Віталій 
+ 6666218687 |          0 |                                  | Marat_ 
+ 6685667453 |          0 | @with_original_rum               | John Silver
+ 6721456520 |          0 |                                  | Vishal 👑 
+ 6736155404 |          0 |                                  | ШвайноКарась 
+ 6755633629 |          0 | @strelkoviv                      | Лена Крылова
+ 6757414774 |          0 |                                  | ART 
+ 6783796904 |          0 |                                  | Ицхак Кнурман🇺🇦🇮🇱
+ 6786459043 |          0 |                                  | W 
+ 6792007641 |          0 | @pornovlad242                    | Влад Порнуха
+ 6811478258 |          0 |                                  | Alex Perov
+ 6818088368 |          0 |                                  | Савелiй 
+ 6828023208 |          0 |                                  | Saveliy 
+ 6828195787 |          0 | @eyeslikeautumn                  | schopenhauer 
+ 6889462947 |          0 |                                  | Alex Mol
+ 6898013788 |          0 |                                  | Жаштам Кунеммаматович 
+ 6913461247 |          0 |                                  | Surprise Mothefuckers 
+ 6921908876 |          0 |                                  | ᅠᅠᅠᅠᅠ 
+ 6922523587 |          0 |                                  | Hsgsvwux 
+ 6938966011 |          0 |                                  | Александра Алиева
+ 6975790489 |          0 |                                  | Wempy 
+ 7009653282 |          0 |                                  | ⚔️ 
+ 7022945838 |          0 |                                  | Arianna Walker
+ 7030536532 |          0 | @xxbbggpp                        | xxbbggpp 
+ 8411237735 |          0 | @shawzyy21                       | 𝙎𝙝𝙖𝙬𝙯𝙮𝙮 
+ 8436617990 |          0 |                                  | Антон Сухомлин
+ 8439522244 |          0 |                                  | Darrel Guglielmo
+ 8446204128 |          0 | @Pelagea_29egaa                  | Пелагея Эсце
+ 8449419295 |          0 |                                  | камилла 
+ 8452815668 |          0 | @AntePetrovic                    | Ante Petrović
+ 8454486942 |          0 | @nuclearfutureforukraine         | Владислав Цирулёв
+ 8463990965 |          0 |                                  | издевательство 
+ 8487979578 |          0 |                                  | свет а
+ 8514620418 |          0 |                                  | P@sh-tet- 
+ 7050498671 |          0 | @GenaLutinko                     | Gena Lutinko
+ 7051497235 |          0 |                                  | Roxanne Kersey
+ 7067462337 |          0 | @skin1488skinh                   | Walter 
+ 8114581884 |          0 |                                  | Gary Mckinney
+ 8119852533 |          0 |                                  | ㅤ3xtremeㅤ 
+ 8158747251 |          0 | @dead_fucking_boy                | . 
+ 8166690963 |          0 |                                  | Маша 
+ 8167759286 |          0 |                                  | Алина 
+ 8171460473 |          0 | @serzhikAra                      | Serg Y
+ 8195335308 |          0 |                                  | Александр 
+ 8248535451 |          0 |                                  | Alex🀄 
+ 8249011438 |          0 |                                  | アレックス🔞 
+ 8302465369 |          0 |                                  | Снежана Документы и образование
+ 8333887647 |          0 |                                  | elc 
+ 8353411250 |          0 |                                  | ㅤ 
+ 8387786081 |          0 |                                  | Карина 
+ 8393919501 |          0 |                                  | Маша 
+ 7804922105 |          0 |                                  | Protectr Prime
+ 7805563082 |          0 |                                  | Gilbert 
+ 7819920123 |          0 | @FirsaM_06                       | FirSa06 
+ 7834559486 |          0 | @ythrgfd34                       | Ира Палковская
+ 7846403965 |          0 |                                  | G G 
+ 7856126917 |          0 |                                  | . .
+ 7856174035 |          0 | @Melitopol13                     | Ігор 
+ 7892446357 |          0 |                                  | ام شادي وفارس 
+ 7901867933 |          0 |                                  | 3РБ 
+ 7944200398 |          0 | @wdyybxvw6cl                     | Marilyn Turrie
+ 7948858264 |          0 | @BobaFettMandolorian             | Boba Fett 
+ 7569032003 |          0 |                                  | Константин 
+ 7656793125 |          0 | @elf670x1i4y                     | Patricia Howell
+ 7692610608 |          0 |                                  | Вадім 
+ 7709567253 |          0 |                                  | Дима Колосов
+ 7740065247 |          0 | @kashmarazrabot4ik               | кашма Kashma22
+ 7764172573 |          0 |                                  | настенька 
+ 7776465581 |          0 |                                  | Олег Безпалый
+ 7782033972 |          0 | @qpwlsq                          | Ksenia 
+ 7798577904 |          0 | @KOstuanitin                     | Константин 
+ 7955506517 |          0 |                                  | Саша Фомина
+ 7957769974 |          0 |                                  | Fedosya Козырева
+ 7962456188 |          0 | @iqyahrcrmx                      | Donnavuf6 Risbberzpe
+ 7976289639 |          0 |                                  | @Dartanianal 
+ 7976577135 |          0 | @arxivator_001                   | arxivator_001 0IQ
+ 7992738617 |          0 |                                  | Sergio Owens
+ 8014831345 |          0 |                                  | Сонечка 
+ 8046811061 |          0 |                                  | Faulerapfel 
+ 8048168095 |          0 |                                  | Martin 
+ 8083563344 |          0 | @alin4ik983                      | Allinn 
+ 7209468865 |          0 | @kaldb_dbnskih                   | . 
+ 7220328579 |          0 |                                  | ЮРИСТ-Раздел имущества 
+ 7228980522 |          0 |                                  | Gexx Ogenn
+ 7273449244 |          0 | @igo_fom                         | Игорь Фоминов
+ 7279794331 |          0 | @amlakdariushO                   | Zirelia🍩🍮 Ms. Orlagh
+ 7316244044 |          0 | @shkaaaarrrr9110                 | 영광👅|6:30 
+ 7336444053 |          0 | @noDDJddnsk                      | алена Brown
+ 7338009500 |          0 | @kdedk                           | aqs 
+ 7400541027 |          0 | @untitledac                      | .. ..
+ 7412829868 |          0 | @titanspoon                      | Jakub Ignacy Guzowski 
+ 7430274052 |          0 | @Fbl2756                         | Aliya 
+ 7438530235 |          0 | @Vera617231                      | Вера Тарасова
+ 7477354868 |          0 |                                  | Aa Bb
+ 7483899472 |          0 |                                  | M М
+ 2122880839 |          0 | @DeFensy_bot                     | DeFensy 🛡⚔️ AntiSpamBot 
+ 7497860842 |          0 |                                  | Светлана Андреева Brown
+ 8719393939 |          0 | @tech_valeriya                   | Лерочка 
+ 8733688145 |          0 |                                  | Павел 
+ 8758869549 |          0 |                                  | Ben Moore
+ 8788559363 |          0 |                                  | карина 
+ 8788789007 |          0 |                                  | Сафина Жвикова
+ 5020351541 |          0 | @AlexeyPetukov                   | Aleksey Petukhov
+ 5050157862 |          0 | @egor_zela                       | Egor Zela
+ 5055003695 |          0 | @Hgaloperidolych                 | мастур Батыров
+ 5057426057 |          0 | @nekiydima                       | Маленький гвинтік 
+ 5068997487 |          0 |                                  | Кузя Абрікосовий 
+ 5082492500 |          0 |                                  | 🍍 
+ 5088094263 |          0 |                                  | Religio Mali
+  171447314 |          0 |                                  | Ойген 
+  175197643 |          0 |                                  | B.T. 
+  277906824 |          0 | @Kymekadze                       | мix 
+  279487436 |          0 | @whatthefuckisgoingoon           | Happy Hofmann
+  288030103 |          0 | @Archer3000                      | Vladislav 
+  295068011 |          0 | @Apolisario                      | Tony 
+  295765556 |          0 | @dmtrua                          | ᴅᴍʏᴛʀᴏ 
+  296651698 |          0 |                                  | ᅠ 
+ 1603701297 |          0 |                                  | Bartholomew Kingston
+ 1608221143 |          0 | @putin_pid0ras                   | Thomas Johnson🐾
+ 5564373755 |          0 |                                  | Alf ­
+ 5569003952 |          0 |                                  | Rio Jener
+ 5592470250 |          0 |                                  | Андрій 
+ 5612020429 |          0 |                                  | For every complex problem, there is an answer that is clear, simple, and wrong.
+ 5617854770 |          0 |                                  | Сергей 
+ 5635200543 |          0 |                                  | ㅤ 
+ 5654255625 |          0 |                                  | Александр Смирнов
+ 5684356039 |          0 |                                  | Варвара 
+ 5436167937 |          0 |                                  | Jolly 
+ 5496958439 |          0 |                                  | Fix55555 
+ 5506593023 |          0 | @andrij_s                        | Andrij S.
+ 5510270511 |          0 |                                  | Felix 
+ 5713324158 |          0 |                                  | Frenklin Gomez
+ 5717941416 |          0 |                                  | Вячеслав 
+ 5719009753 |          0 | @VeKliN                          | Kliment Vereshcagin
+ 5734624204 |          0 | @Viozo183                        | Ігор Валерійович Коломойський
+ 5746132027 |          0 |                                  | Gachi Keksik
+ 5775879132 |          0 | @Thg75                           | 75Th 
+ 5818688094 |          0 | @Sakonnnik                       | Артем 
+ 5823114387 |          0 | @DenisGudalin                    | Денис 
+ 5846337083 |          0 |                                  | Тишина 
+ 1952074617 |          0 | @neuemoon                        | New Moon
+ 1961864629 |          0 |                                  | Наталья 
+ 1964884761 |          0 | @tarasm1                         | T M
+ 1996748029 |          0 |                                  | 😎 
+ 2040623099 |          0 |                                  | Lloyd Glen
